@@ -4,7 +4,7 @@
 
 Pythia ranks carbohydrate-binding module (CBM) sequences for polymer-binding assays. It provides six sequence-based random forests, one per polymer. Predictions are intended for prescreening and require experimental confirmation.
 
-[Use the web tool](https://constanrine5d.github.io/pythia-website/) · [Open the notebooks](notebooks/) · [Reproduce the analyses](#reproduce-the-analyses)
+[Use the web tool](https://constanrine5d.github.io/pythia-website/) | [Reproduce the analyses](#reproduce-the-analyses)
 
 ## Predict from a FASTA file
 
@@ -18,7 +18,7 @@ Use isolated CBM sequences and a unique FASTA header for each candidate. The raw
 
 ## Data and results
 
-- [Curated sequences and assay data](data/) from the [Rennison et al. binding screen](https://doi.org/10.1002/cssc.202500468).
+- [Curated sequences and assay data](data/) from the [Rennison et al. 2025 binding screen](https://doi.org/10.1002/cssc.202500468).
 - [Grouped evaluation](notebooks/04_benchmark.ipynb) of 360 setups per polymer, with separate training, validation and test folds for each fit.
 - [100-seed campaign](notebooks/05_select_and_calibrate.ipynb) and [released models](models/registry_trained_models.json). Selecting models by test AUC makes their reported test performance optimistic. The study did not evaluate an independent experimental dataset.
 - [PET docking inputs and scores](data/docking/) for all 703 CBMs with usable PET labels.
@@ -44,8 +44,6 @@ python -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.time
 
 Figures 1 and 3 include campaign results, so they are assembled after the campaign is fitted. The notebooks display the figures and write the full-resolution PNGs and generated tables under `figure-build/`. Use the pinned MMseqs2 18 release to rebuild the published clusters. The manuscript images were rendered with `rsvg-convert` 2.56.3 and Arial for Figure 3. Other renderer or font versions can produce small pixel differences. [MMseqs2 18-8cc5c](https://github.com/soedinglab/MMseqs2/releases/tag/18-8cc5c)
 
-Notebook 04 trains all 360 classifier and feature-set combinations for each polymer. It uses ten distinct three-fold training assignments per setup. The default `recalculate = True` fits all classifiers and compares the scores with the published files. An interrupted search resumes from `figure-build/classifier_search/`. For a quicker run, set `recalculate = False` to start from the published scores and recompute the evaluation and figures. The full classifier search took about 27 minutes with eight workers in the reference run.
-
-PET docking is a separate workflow. See [the prepared inputs, Vina procedure and Figure 4 rendering instructions](data/docking/).
+Notebook 04 trains all 360 classifier and feature-set combinations for each polymer. It uses ten distinct three-fold training assignments per setup. The default `recalculate = True` fits all classifiers and compares the scores with the published files. An interrupted search resumes from `figure-build/classifier_search/`. For a quicker run, set `recalculate = False` to start from the published scores and recompute the evaluation and figures. The full classifier search took about 27 minutes with eight workers in the reference run on an M1 Max CPU.
 
 Pythia-authored code is MIT licensed. Source-derived data and trained models are available under CC BY-NC 4.0. See [LICENSES.md](LICENSES.md).
