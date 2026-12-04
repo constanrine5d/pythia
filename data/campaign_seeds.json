@@ -1,0 +1,502 @@
+[
+  {
+    "run_id": "seed_001",
+    "split_seed": 207483,
+    "model_seed": 336727
+  },
+  {
+    "run_id": "seed_002",
+    "split_seed": 515720,
+    "model_seed": 194644
+  },
+  {
+    "run_id": "seed_003",
+    "split_seed": 433340,
+    "model_seed": 479264
+  },
+  {
+    "run_id": "seed_004",
+    "split_seed": 536380,
+    "model_seed": 981579
+  },
+  {
+    "run_id": "seed_005",
+    "split_seed": 905954,
+    "model_seed": 429447
+  },
+  {
+    "run_id": "seed_006",
+    "split_seed": 327305,
+    "model_seed": 471264
+  },
+  {
+    "run_id": "seed_007",
+    "split_seed": 804878,
+    "model_seed": 23724
+  },
+  {
+    "run_id": "seed_008",
+    "split_seed": 165042,
+    "model_seed": 360065
+  },
+  {
+    "run_id": "seed_009",
+    "split_seed": 905358,
+    "model_seed": 288260
+  },
+  {
+    "run_id": "seed_010",
+    "split_seed": 258055,
+    "model_seed": 878060
+  },
+  {
+    "run_id": "seed_011",
+    "split_seed": 179369,
+    "model_seed": 90701
+  },
+  {
+    "run_id": "seed_012",
+    "split_seed": 64783,
+    "model_seed": 894689
+  },
+  {
+    "run_id": "seed_013",
+    "split_seed": 796280,
+    "model_seed": 477382
+  },
+  {
+    "run_id": "seed_014",
+    "split_seed": 918830,
+    "model_seed": 74069
+  },
+  {
+    "run_id": "seed_015",
+    "split_seed": 507854,
+    "model_seed": 760764
+  },
+  {
+    "run_id": "seed_016",
+    "split_seed": 650938,
+    "model_seed": 472783
+  },
+  {
+    "run_id": "seed_017",
+    "split_seed": 130388,
+    "model_seed": 459937
+  },
+  {
+    "run_id": "seed_018",
+    "split_seed": 958185,
+    "model_seed": 600997
+  },
+  {
+    "run_id": "seed_019",
+    "split_seed": 447384,
+    "model_seed": 914546
+  },
+  {
+    "run_id": "seed_020",
+    "split_seed": 965807,
+    "model_seed": 480206
+  },
+  {
+    "run_id": "seed_021",
+    "split_seed": 707676,
+    "model_seed": 395937
+  },
+  {
+    "run_id": "seed_022",
+    "split_seed": 212120,
+    "model_seed": 144338
+  },
+  {
+    "run_id": "seed_023",
+    "split_seed": 399279,
+    "model_seed": 62957
+  },
+  {
+    "run_id": "seed_024",
+    "split_seed": 140317,
+    "model_seed": 578305
+  },
+  {
+    "run_id": "seed_025",
+    "split_seed": 803878,
+    "model_seed": 596210
+  },
+  {
+    "run_id": "seed_026",
+    "split_seed": 612853,
+    "model_seed": 366948
+  },
+  {
+    "run_id": "seed_027",
+    "split_seed": 882536,
+    "model_seed": 627591
+  },
+  {
+    "run_id": "seed_028",
+    "split_seed": 573443,
+    "model_seed": 581102
+  },
+  {
+    "run_id": "seed_029",
+    "split_seed": 892743,
+    "model_seed": 604540
+  },
+  {
+    "run_id": "seed_030",
+    "split_seed": 976677,
+    "model_seed": 835437
+  },
+  {
+    "run_id": "seed_031",
+    "split_seed": 534459,
+    "model_seed": 68945
+  },
+  {
+    "run_id": "seed_032",
+    "split_seed": 874476,
+    "model_seed": 363136
+  },
+  {
+    "run_id": "seed_033",
+    "split_seed": 591780,
+    "model_seed": 947373
+  },
+  {
+    "run_id": "seed_034",
+    "split_seed": 39871,
+    "model_seed": 520496
+  },
+  {
+    "run_id": "seed_035",
+    "split_seed": 112680,
+    "model_seed": 943666
+  },
+  {
+    "run_id": "seed_036",
+    "split_seed": 599305,
+    "model_seed": 456053
+  },
+  {
+    "run_id": "seed_037",
+    "split_seed": 514366,
+    "model_seed": 274103
+  },
+  {
+    "run_id": "seed_038",
+    "split_seed": 457554,
+    "model_seed": 802262
+  },
+  {
+    "run_id": "seed_039",
+    "split_seed": 565853,
+    "model_seed": 866495
+  },
+  {
+    "run_id": "seed_040",
+    "split_seed": 489168,
+    "model_seed": 131703
+  },
+  {
+    "run_id": "seed_041",
+    "split_seed": 374164,
+    "model_seed": 146401
+  },
+  {
+    "run_id": "seed_042",
+    "split_seed": 940064,
+    "model_seed": 98801
+  },
+  {
+    "run_id": "seed_043",
+    "split_seed": 248234,
+    "model_seed": 66096
+  },
+  {
+    "run_id": "seed_044",
+    "split_seed": 872007,
+    "model_seed": 540311
+  },
+  {
+    "run_id": "seed_045",
+    "split_seed": 990128,
+    "model_seed": 775866
+  },
+  {
+    "run_id": "seed_046",
+    "split_seed": 535675,
+    "model_seed": 906869
+  },
+  {
+    "run_id": "seed_047",
+    "split_seed": 941416,
+    "model_seed": 967916
+  },
+  {
+    "run_id": "seed_048",
+    "split_seed": 915596,
+    "model_seed": 229550
+  },
+  {
+    "run_id": "seed_049",
+    "split_seed": 619350,
+    "model_seed": 807644
+  },
+  {
+    "run_id": "seed_050",
+    "split_seed": 221589,
+    "model_seed": 544991
+  },
+  {
+    "run_id": "seed_051",
+    "split_seed": 263493,
+    "model_seed": 309527
+  },
+  {
+    "run_id": "seed_052",
+    "split_seed": 6780,
+    "model_seed": 133746
+  },
+  {
+    "run_id": "seed_053",
+    "split_seed": 739656,
+    "model_seed": 933234
+  },
+  {
+    "run_id": "seed_054",
+    "split_seed": 905525,
+    "model_seed": 444124
+  },
+  {
+    "run_id": "seed_055",
+    "split_seed": 489781,
+    "model_seed": 224331
+  },
+  {
+    "run_id": "seed_056",
+    "split_seed": 981374,
+    "model_seed": 29220
+  },
+  {
+    "run_id": "seed_057",
+    "split_seed": 102570,
+    "model_seed": 290336
+  },
+  {
+    "run_id": "seed_058",
+    "split_seed": 778488,
+    "model_seed": 207141
+  },
+  {
+    "run_id": "seed_059",
+    "split_seed": 800784,
+    "model_seed": 302659
+  },
+  {
+    "run_id": "seed_060",
+    "split_seed": 10354,
+    "model_seed": 497717
+  },
+  {
+    "run_id": "seed_061",
+    "split_seed": 134852,
+    "model_seed": 340143
+  },
+  {
+    "run_id": "seed_062",
+    "split_seed": 322114,
+    "model_seed": 405248
+  },
+  {
+    "run_id": "seed_063",
+    "split_seed": 414427,
+    "model_seed": 404159
+  },
+  {
+    "run_id": "seed_064",
+    "split_seed": 473518,
+    "model_seed": 784837
+  },
+  {
+    "run_id": "seed_065",
+    "split_seed": 161986,
+    "model_seed": 402404
+  },
+  {
+    "run_id": "seed_066",
+    "split_seed": 902394,
+    "model_seed": 681279
+  },
+  {
+    "run_id": "seed_067",
+    "split_seed": 489025,
+    "model_seed": 489991
+  },
+  {
+    "run_id": "seed_068",
+    "split_seed": 385112,
+    "model_seed": 988131
+  },
+  {
+    "run_id": "seed_069",
+    "split_seed": 477623,
+    "model_seed": 394886
+  },
+  {
+    "run_id": "seed_070",
+    "split_seed": 436876,
+    "model_seed": 143852
+  },
+  {
+    "run_id": "seed_071",
+    "split_seed": 807883,
+    "model_seed": 249204
+  },
+  {
+    "run_id": "seed_072",
+    "split_seed": 549918,
+    "model_seed": 512266
+  },
+  {
+    "run_id": "seed_073",
+    "split_seed": 610731,
+    "model_seed": 399431
+  },
+  {
+    "run_id": "seed_074",
+    "split_seed": 674443,
+    "model_seed": 191398
+  },
+  {
+    "run_id": "seed_075",
+    "split_seed": 49972,
+    "model_seed": 619108
+  },
+  {
+    "run_id": "seed_076",
+    "split_seed": 896531,
+    "model_seed": 932440
+  },
+  {
+    "run_id": "seed_077",
+    "split_seed": 827718,
+    "model_seed": 998808
+  },
+  {
+    "run_id": "seed_078",
+    "split_seed": 207530,
+    "model_seed": 165711
+  },
+  {
+    "run_id": "seed_079",
+    "split_seed": 70438,
+    "model_seed": 529644
+  },
+  {
+    "run_id": "seed_080",
+    "split_seed": 32030,
+    "model_seed": 494336
+  },
+  {
+    "run_id": "seed_081",
+    "split_seed": 739893,
+    "model_seed": 756267
+  },
+  {
+    "run_id": "seed_082",
+    "split_seed": 246501,
+    "model_seed": 18581
+  },
+  {
+    "run_id": "seed_083",
+    "split_seed": 826229,
+    "model_seed": 262118
+  },
+  {
+    "run_id": "seed_084",
+    "split_seed": 439210,
+    "model_seed": 798269
+  },
+  {
+    "run_id": "seed_085",
+    "split_seed": 425916,
+    "model_seed": 112526
+  },
+  {
+    "run_id": "seed_086",
+    "split_seed": 821761,
+    "model_seed": 504658
+  },
+  {
+    "run_id": "seed_087",
+    "split_seed": 744452,
+    "model_seed": 984118
+  },
+  {
+    "run_id": "seed_088",
+    "split_seed": 353421,
+    "model_seed": 861652
+  },
+  {
+    "run_id": "seed_089",
+    "split_seed": 237887,
+    "model_seed": 17907
+  },
+  {
+    "run_id": "seed_090",
+    "split_seed": 56257,
+    "model_seed": 521391
+  },
+  {
+    "run_id": "seed_091",
+    "split_seed": 50278,
+    "model_seed": 37638
+  },
+  {
+    "run_id": "seed_092",
+    "split_seed": 753150,
+    "model_seed": 462769
+  },
+  {
+    "run_id": "seed_093",
+    "split_seed": 564233,
+    "model_seed": 883991
+  },
+  {
+    "run_id": "seed_094",
+    "split_seed": 825665,
+    "model_seed": 230586
+  },
+  {
+    "run_id": "seed_095",
+    "split_seed": 834371,
+    "model_seed": 777045
+  },
+  {
+    "run_id": "seed_096",
+    "split_seed": 89433,
+    "model_seed": 124690
+  },
+  {
+    "run_id": "seed_097",
+    "split_seed": 489517,
+    "model_seed": 757729
+  },
+  {
+    "run_id": "seed_098",
+    "split_seed": 28888,
+    "model_seed": 614259
+  },
+  {
+    "run_id": "seed_099",
+    "split_seed": 375610,
+    "model_seed": 414403
+  },
+  {
+    "run_id": "seed_100",
+    "split_seed": 723252,
+    "model_seed": 170706
+  }
+]

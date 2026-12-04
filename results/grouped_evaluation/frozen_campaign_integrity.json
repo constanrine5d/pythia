@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-07",
+  "passed": true,
+  "baseline_files": 3125,
+  "byte_identical_files": 3125,
+  "scope": "Data, homology groups, folds, seeds, all 600 campaign records and outputs, and six released weight files. Corrected multinomial-NB benchmark comparisons are excluded from this byte-preservation scope.",
+  "registry_model_entries_identical": true,
+  "non_multinomial_recipe_cells": 2070,
+  "non_multinomial_primary_predictions_and_calibrations_unchanged": true,
+  "non_multinomial_secondary_results_exactly_unchanged": true,
+  "authorized_scientific_change": "Train-fitted min\u2013max clipping for multinomial NB only; 90 endpoint\u2013feature cells and their dependent comparisons, intervals and secondary summaries recalculated.",
+  "preserved": "All original campaign numbers, validation calibrators, thresholds, test intervals, selected model identities, released weights and registry model metrics."
+}

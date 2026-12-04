@@ -1,0 +1,37 @@
+{
+  "vina_version": "1.2.7",
+  "scoring": "vina",
+  "ligand": {
+    "name": "2-HE(MHET)4, neutral hydroxyethyl-terminated PET tetramer from PubChem CID 130323426",
+    "pubchem_cid": 130323426,
+    "inchikey": "AXPYQJRPLUZWOH-UHFFFAOYSA-N",
+    "pubchem_sdf_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/130323426/SDF?record_type=2d",
+    "pubchem_sdf_sha256": "4793d297a40387b9711e074e3da73d0cbb98dc6761ec82caf44f694d69b24217",
+    "formula": "C42H38O18",
+    "heavy_atoms": 60,
+    "conformers": 1,
+    "coordinate_builder": "Open Babel 3.1.1 OBBuilder",
+    "energy_minimization": false,
+    "partial_charge_model": "Gasteiger"
+  },
+  "blind": {
+    "box": "Frozen prepared receptor bounds plus 12 angstroms on every side",
+    "exhaustiveness": 8,
+    "seed": 1701
+  },
+  "focused": {
+    "blind_modes": 3,
+    "box_center": "Arithmetic mean of the ligand heavy-atom coordinates in each blind pose",
+    "box_padding_per_side_angstrom": 5,
+    "exhaustiveness": 6,
+    "seed": 2909
+  },
+  "num_modes": 9,
+  "energy_range_kcal_mol": 4,
+  "cpu_per_search": 4,
+  "concurrent_receptors": 4,
+  "timeout_per_search_seconds": 3600,
+  "vina_sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644",
+  "ligand_sha256": "070c9a2274ed4292dec787c05452da04504f1117bfce62d08fde2d1e69303984",
+  "receptors_sha256": "7454b3b87a5966b4ff94c25509845138b40083182010dbf6110f462be4c7ad6a"
+}

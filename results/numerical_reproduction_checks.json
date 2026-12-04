@@ -1,0 +1,926 @@
+{
+  "checks": [
+    {
+      "check": "grouped.complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "grouped.Holm2160",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "grouped.bootstrap_budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.multinomial_nonnegative_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.independent_multinomial_scores",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.independent_7200_metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.independent_7200_validation_thresholds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.independent_calibrators",
+      "passed": true,
+      "detail": "440 fits, including every multinomial-NB calibration"
+    },
+    {
+      "check": "avicel.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "avicel.grouped.independent_4000_interval",
+      "passed": true,
+      "detail": {
+        "cell": "aac+class+pair|multinomial_nb",
+        "interval": [
+          0.5085200294852257,
+          0.5984097823500634
+        ]
+      }
+    },
+    {
+      "check": "chitin.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.multinomial_nonnegative_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.independent_multinomial_scores",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.independent_7200_metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.independent_7200_validation_thresholds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.independent_calibrators",
+      "passed": true,
+      "detail": "440 fits, including every multinomial-NB calibration"
+    },
+    {
+      "check": "chitin.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chitin.grouped.independent_4000_interval",
+      "passed": true,
+      "detail": {
+        "cell": "aac+class+pair|multinomial_nb",
+        "interval": [
+          0.5355705857276917,
+          0.6396071583032608
+        ]
+      }
+    },
+    {
+      "check": "ldpe.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.multinomial_nonnegative_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.independent_multinomial_scores",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.independent_7200_metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.independent_7200_validation_thresholds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.independent_calibrators",
+      "passed": true,
+      "detail": "440 fits, including every multinomial-NB calibration"
+    },
+    {
+      "check": "ldpe.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ldpe.grouped.independent_4000_interval",
+      "passed": true,
+      "detail": {
+        "cell": "aac+class+pair|multinomial_nb",
+        "interval": [
+          0.5070131421089172,
+          0.6067297711968422
+        ]
+      }
+    },
+    {
+      "check": "pet.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.multinomial_nonnegative_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.independent_multinomial_scores",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.independent_7200_metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.independent_7200_validation_thresholds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.independent_calibrators",
+      "passed": true,
+      "detail": "440 fits, including every multinomial-NB calibration"
+    },
+    {
+      "check": "pet.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "pet.grouped.independent_4000_interval",
+      "passed": true,
+      "detail": {
+        "cell": "aac+class+pair|multinomial_nb",
+        "interval": [
+          0.489914520829916,
+          0.5727691560983658
+        ]
+      }
+    },
+    {
+      "check": "ps.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.multinomial_nonnegative_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.independent_multinomial_scores",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.independent_7200_metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.independent_7200_validation_thresholds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.independent_calibrators",
+      "passed": true,
+      "detail": "440 fits, including every multinomial-NB calibration"
+    },
+    {
+      "check": "ps.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "ps.grouped.independent_4000_interval",
+      "passed": true,
+      "detail": {
+        "cell": "aac+class+pair|multinomial_nb",
+        "interval": [
+          0.5363009914755821,
+          0.6373838320374489
+        ]
+      }
+    },
+    {
+      "check": "starch.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.multinomial_nonnegative_inputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.independent_multinomial_scores",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.independent_7200_metrics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.independent_7200_validation_thresholds",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.independent_calibrators",
+      "passed": true,
+      "detail": "440 fits, including every multinomial-NB calibration"
+    },
+    {
+      "check": "starch.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "starch.grouped.independent_4000_interval",
+      "passed": true,
+      "detail": {
+        "cell": "aac+class+pair|multinomial_nb",
+        "interval": [
+          0.49068704918026923,
+          0.5751187801361084
+        ]
+      }
+    },
+    {
+      "check": "reference_benchmark.complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "campaign.complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "avicel.campaign.summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "avicel.released.hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "avicel.release.rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "avicel.release.metrics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "avicel.release.100000.bootstrap",
+      "passed": true,
+      "detail": {
+        "auc_lo": 0.6326919689774513,
+        "auc_hi": 0.8179500102996826,
+        "ap_lo": 0.7479411229491234,
+        "ap_hi": 0.9162020280957222,
+        "mcc_lo": 0.04008164741098881,
+        "mcc_hi": 0.45406650900840756,
+        "p_bootstrap_centered": 9.99990000099999e-06
+      }
+    },
+    {
+      "check": "chitin.campaign.summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "chitin.released.hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "chitin.release.rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "chitin.release.metrics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "chitin.release.100000.bootstrap",
+      "passed": true,
+      "detail": {
+        "auc_lo": 0.5494844526052475,
+        "auc_hi": 0.7827262088656425,
+        "ap_lo": 0.6408002316951752,
+        "ap_hi": 0.8725013524293899,
+        "mcc_lo": -0.06707265470176935,
+        "mcc_hi": 0.3305664338171481,
+        "p_bootstrap_centered": 0.00013999860001399987
+      }
+    },
+    {
+      "check": "ldpe.campaign.summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ldpe.released.hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ldpe.release.rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ldpe.release.metrics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ldpe.release.100000.bootstrap",
+      "passed": true,
+      "detail": {
+        "auc_lo": 0.552447509765625,
+        "auc_hi": 0.7072669684886931,
+        "ap_lo": 0.36538854986429214,
+        "ap_hi": 0.5885974019765854,
+        "mcc_lo": 0.03475506007671357,
+        "mcc_hi": 0.36760732531547546,
+        "p_bootstrap_centered": 0.002769972300276997
+      }
+    },
+    {
+      "check": "pet.campaign.summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pet.released.hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pet.release.rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pet.release.metrics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pet.release.100000.bootstrap",
+      "passed": true,
+      "detail": {
+        "auc_lo": 0.5238512739539146,
+        "auc_hi": 0.7635033354163169,
+        "ap_lo": 0.2787919998168945,
+        "ap_hi": 0.6208273887634277,
+        "mcc_lo": -0.006768391258083282,
+        "mcc_hi": 0.27917956635355945,
+        "p_bootstrap_centered": 0.013479865201347986
+      }
+    },
+    {
+      "check": "ps.campaign.summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ps.released.hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ps.release.rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ps.release.metrics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ps.release.100000.bootstrap",
+      "passed": true,
+      "detail": {
+        "auc_lo": 0.6035341799259186,
+        "auc_hi": 0.7992597684264182,
+        "ap_lo": 0.4979032337665558,
+        "ap_hi": 0.7239281103014946,
+        "mcc_lo": 0.2330358874052763,
+        "mcc_hi": 0.5238096252083778,
+        "p_bootstrap_centered": 9.99990000099999e-06
+      }
+    },
+    {
+      "check": "starch.campaign.summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "starch.released.hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "starch.release.rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "starch.release.metrics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "starch.release.100000.bootstrap",
+      "passed": true,
+      "detail": {
+        "auc_lo": 0.5272648617625236,
+        "auc_hi": 0.7223071619868279,
+        "ap_lo": 0.31339067593216896,
+        "ap_hi": 0.5651624232530593,
+        "mcc_lo": 0.0691375482827425,
+        "mcc_hi": 0.39842170551419254,
+        "p_bootstrap_centered": 0.007149928500714993
+      }
+    },
+    {
+      "check": "dataset.counts",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "details": {
+    "avicel": {
+      "recipes": 360,
+      "individual_outer_evaluations": 7200,
+      "negative_platt_fits": 1358,
+      "auc_median": 0.5501783705495176,
+      "auc_range": [
+        0.4578467860468775,
+        0.6048492964329572
+      ],
+      "campaign": {
+        "mean_auc": 0.5894598544730687,
+        "sd_auc": 0.06172425279747477,
+        "validation_test_r": -0.5855293351441684,
+        "descriptor_wins": 80,
+        "median_delta": 0.035705321285140604,
+        "released_run": "seed_041",
+        "released_auc": 0.7343137254901961
+      }
+    },
+    "chitin": {
+      "recipes": 360,
+      "individual_outer_evaluations": 7200,
+      "negative_platt_fits": 1503,
+      "auc_median": 0.5544979982153291,
+      "auc_range": [
+        0.4616312842793458,
+        0.6199165365870771
+      ],
+      "campaign": {
+        "mean_auc": 0.5739711146768748,
+        "sd_auc": 0.054078001219072136,
+        "validation_test_r": -0.515288333158834,
+        "descriptor_wins": 39,
+        "median_delta": -0.0291677113483153,
+        "released_run": "seed_076",
+        "released_auc": 0.6841975308641975
+      }
+    },
+    "ldpe": {
+      "recipes": 360,
+      "individual_outer_evaluations": 7200,
+      "negative_platt_fits": 1545,
+      "auc_median": 0.5385133884919716,
+      "auc_range": [
+        0.478871568169721,
+        0.5791787270333999
+      ],
+      "campaign": {
+        "mean_auc": 0.5532201895743067,
+        "sd_auc": 0.02904509544841296,
+        "validation_test_r": -0.11030687548431614,
+        "descriptor_wins": 68,
+        "median_delta": 0.013589559386973048,
+        "released_run": "seed_052",
+        "released_auc": 0.6240300375469336
+      }
+    },
+    "pet": {
+      "recipes": 360,
+      "individual_outer_evaluations": 7200,
+      "negative_platt_fits": 2656,
+      "auc_median": 0.5187006335397637,
+      "auc_range": [
+        0.4537797062688799,
+        0.5890478794798109
+      ],
+      "campaign": {
+        "mean_auc": 0.5512085375430572,
+        "sd_auc": 0.052696357114638916,
+        "validation_test_r": -0.35321012645217176,
+        "descriptor_wins": 65,
+        "median_delta": 0.01725386853435625,
+        "released_run": "seed_078",
+        "released_auc": 0.6383333333333333
+      }
+    },
+    "ps": {
+      "recipes": 360,
+      "individual_outer_evaluations": 7200,
+      "negative_platt_fits": 281,
+      "auc_median": 0.5836027638350096,
+      "auc_range": [
+        0.4925307202936583,
+        0.6260889900216231
+      ],
+      "campaign": {
+        "mean_auc": 0.6136125944399083,
+        "sd_auc": 0.05057090225413362,
+        "validation_test_r": -0.2935729366677879,
+        "descriptor_wins": 78,
+        "median_delta": 0.0243032329988851,
+        "released_run": "seed_058",
+        "released_auc": 0.7268673355629878
+      }
+    },
+    "starch": {
+      "recipes": 360,
+      "individual_outer_evaluations": 7200,
+      "negative_platt_fits": 1848,
+      "auc_median": 0.5341953097083851,
+      "auc_range": [
+        0.4607460229644536,
+        0.5732345873234651
+      ],
+      "campaign": {
+        "mean_auc": 0.5319501040117168,
+        "sd_auc": 0.035970284354090214,
+        "validation_test_r": -0.08942636343499716,
+        "descriptor_wins": 54,
+        "median_delta": 0.006557677252830249,
+        "released_run": "seed_016",
+        "released_auc": 0.6241039426523297
+      }
+    }
+  },
+  "benchmark_cache_precision_differences": [],
+  "passed": true
+}

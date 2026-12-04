@@ -1,0 +1,23 @@
+{
+  "protocol": "five-fold grouped evaluation with inner calibration and threshold determination",
+  "algorithm_version": 1,
+  "inner_cache_version": 3,
+  "model_seeds": [
+    175289,
+    898294,
+    724857,
+    896698,
+    472014
+  ],
+  "cells": 360,
+  "outer_folds": 5,
+  "fits_per_outer_fold": 4,
+  "recipe_selection": false,
+  "calibration": "individual validation fold",
+  "bar_statistic": "arithmetic mean of 20 individual outer-fold AUCs; not AUC of averaged predictions",
+  "sources": {
+    "results/nested/checkpoints/starch/pairwise_scores.npy": "7c16f806d69731cdf9e04bb197d7661a53b15140b3ed986c1db1c73847fa3529",
+    "results/nested/checkpoints/starch/state.json": "0ccde00cd91c8c0de2b1312cf2b3352a3a44c1cf78e2333cb1adbc91a03015c3",
+    "data/outer_folds.csv": "6b5ea9c89fe248cb4fd9019e326061ff3cde698e69ddab8cb0e8fe56048f6edd"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_article": {
+    "title": "A High-Throughput Investigation of the Binding Specificity of Carbohydrate-Binding Modules for Synthetic and Natural Polymers",
+    "doi": "10.1002/cssc.202500468"
+  },
+  "source_workbook": {
+    "filename": "Supplementarytable1.xlsx",
+    "sha256": "17f45a31c30304d3dd3e3638cadbbdcd631e56bae312ff9cd91dab4f627dfd69",
+    "sheets_used": [
+      "CBM_sequences_selected",
+      "CBM_sequences_synthesized",
+      "Purified_CBMs",
+      "Holdup_results"
+    ]
+  },
+  "assayed_rows": 729,
+  "domain_sequence_rule": "Take the domain sequence from CBM_sequences_selected, remove terminal stop characters, then strip leading glycines from the expression construct.",
+  "selection_rule": "Retain every assayed CBM domain. Two polyester hydrolases without a CBM family annotation and seven tandem constructs represented by their constituent domains were excluded.",
+  "analytical_metadata": {
+    "rows": 720,
+    "sha256": "23456623921bbe5141ab5dcd6aa750073504c60aa41b290251dcb1a3ab43ae32"
+  },
+  "excluded_rows": 9,
+  "exclusion_counts": {
+    "not_a_cbm": 2,
+    "tandem_construct": 7
+  }
+}

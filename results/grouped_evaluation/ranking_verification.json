@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "scope": "Integer encoding preserves score order, ties and stable panel-order tie resolution; all seeds and simulation draws are unchanged.",
+  "checks": [
+    {
+      "polymer": "avicel",
+      "rank_order_identical": true,
+      "rankings_checked": 14400
+    },
+    {
+      "polymer": "chitin",
+      "rank_order_identical": true,
+      "rankings_checked": 14400
+    },
+    {
+      "polymer": "ldpe",
+      "rank_order_identical": true,
+      "rankings_checked": 14400
+    },
+    {
+      "polymer": "pet",
+      "rank_order_identical": true,
+      "rankings_checked": 14400
+    },
+    {
+      "polymer": "ps",
+      "rank_order_identical": true,
+      "rankings_checked": 14400
+    },
+    {
+      "polymer": "starch",
+      "rank_order_identical": true,
+      "rankings_checked": 14400
+    }
+  ]
+}

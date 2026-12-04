@@ -1,0 +1,10 @@
+protein_id,accession_id,cbm_family,decision,reason,note
+APR1193,PHL7,,excluded,not_a_cbm,"Polyester hydrolase PHL7, 263 aa. CBM family blank in the source workbook; sequence begins GANPYERGP (alpha/beta-hydrolase fold). Assay control."
+APR1194,Tfcut2,,excluded,not_a_cbm,"Thermobifida fusca cutinase Tfcut2, 265 aa. CBM family blank in the source workbook; same hydrolase N-terminus. Assay control."
+APR1146,ACE85978,CBM10,excluded,tandem_construct,"169 aa CBM2+CBM10. Accession ACE85978 also present as APR636 (CBM2, 104 aa). Ser fraction 0.254."
+APR1157,AIF91557,CBM10,excluded,tandem_construct,189 aa CBM2+CBM10; contains APR1156 (33 aa) at position 156. Poly-Ser linker run of 51. Ser fraction 0.365.
+APR1159,AIF91536,CBM10,excluded,tandem_construct,188 aa CBM10+CBM2; contains APR1158 (33 aa) at position 0. Poly-Ser linker run of 41. Ser fraction 0.335.
+APR1161,ABD81896,CBM10,excluded,tandem_construct,193 aa CBM2+CBM10; contains APR1160 (32 aa) at position 161. Poly-Ser linker run of 20. Ser fraction 0.342.
+APR1141,AIF91529,CBM10,excluded,tandem_construct,137 aa CBM10+CBM10; contains APR1139 (32 aa) at 0 and APR1140 (33 aa) at 104. Poly-Ser linker run of 36. Ser fraction 0.365.
+APR1144,ACE84673,CBM10,excluded,tandem_construct,73 aa CBM10+CBM10; contains APR1143 (34 aa) at 0 and APR1142 (35 aa) at 38. No artificial linker.
+APR1166,BAA25188,CBM10,excluded,tandem_construct,66 aa CBM10+CBM10; contains APR1165 (34 aa) at 0 and APR1164 (28 aa) at 38. No artificial linker.

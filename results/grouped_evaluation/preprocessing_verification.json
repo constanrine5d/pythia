@@ -1,0 +1,41 @@
+{
+  "input_policy": "Training-fitted min\u2013max scaling clips multinomial-NB held-out inputs to [0,1]. Other classifiers retain their recorded preprocessing.",
+  "cache_version": 3,
+  "reference_bootstrap_checks_per_cell": 64,
+  "reference_bootstrap_draws": 4000,
+  "non_multinomial_raw_predictions_unchanged": true,
+  "non_multinomial_calibrations_and_calls_unchanged": true,
+  "endpoints": [
+    {
+      "polymer": "avicel",
+      "reference_cells_changed": 15,
+      "three_fold_cells_changed": 15
+    },
+    {
+      "polymer": "chitin",
+      "reference_cells_changed": 15,
+      "three_fold_cells_changed": 15
+    },
+    {
+      "polymer": "ldpe",
+      "reference_cells_changed": 15,
+      "three_fold_cells_changed": 15
+    },
+    {
+      "polymer": "pet",
+      "reference_cells_changed": 15,
+      "three_fold_cells_changed": 15
+    },
+    {
+      "polymer": "ps",
+      "reference_cells_changed": 15,
+      "three_fold_cells_changed": 15
+    },
+    {
+      "polymer": "starch",
+      "reference_cells_changed": 15,
+      "three_fold_cells_changed": 15
+    }
+  ],
+  "reference_timing": "Wall-clock timings are not reported for the corrected multinomial-NB cells."
+}

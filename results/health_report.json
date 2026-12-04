@@ -1,0 +1,602 @@
+{
+  "passed": true,
+  "n_checks": 119,
+  "n_failed": 0,
+  "checks": [
+    {
+      "name": "data.metadata_rows",
+      "passed": true,
+      "detail": "rows=720"
+    },
+    {
+      "name": "data.unique_protein_ids",
+      "passed": true,
+      "detail": "unique=720/720"
+    },
+    {
+      "name": "data.unique_sequences",
+      "passed": true,
+      "detail": "unique=720/720"
+    },
+    {
+      "name": "data.canonical_sequences",
+      "passed": true,
+      "detail": "canonical=720/720"
+    },
+    {
+      "name": "data.training_length_range",
+      "passed": true,
+      "detail": "range=28-172"
+    },
+    {
+      "name": "data.no_machine_specific_columns",
+      "passed": true,
+      "detail": "columns=13"
+    },
+    {
+      "name": "folds.six_endpoints",
+      "passed": true,
+      "detail": "{'avicel': 666, 'chitin': 652, 'ldpe': 672, 'pet': 703, 'ps': 668, 'starch': 699}"
+    },
+    {
+      "name": "folds.no_group_leakage",
+      "passed": true,
+      "detail": "max_folds_per_group=1"
+    },
+    {
+      "name": "folds.protein_assignment_consistent",
+      "passed": true,
+      "detail": "max_folds_per_protein=1"
+    },
+    {
+      "name": "folds.expected_fold_ids",
+      "passed": true,
+      "detail": "folds=[0, 1, 2, 3, 4]"
+    },
+    {
+      "name": "data.provenance",
+      "passed": true,
+      "detail": "metadata_sha256=23456623921bbe5141ab5dcd6aa750073504c60aa41b290251dcb1a3ab43ae32"
+    },
+    {
+      "name": "data.curation_exclusions",
+      "passed": true,
+      "detail": "{'tandem_construct': 7, 'not_a_cbm': 2}"
+    },
+    {
+      "name": "data.deterministic_reconstruction",
+      "passed": true,
+      "detail": "five derived tables match exactly"
+    },
+    {
+      "name": "benchmark.exists",
+      "passed": true,
+      "detail": "results/benchmark/benchmark_cells.csv"
+    },
+    {
+      "name": "benchmark.cells",
+      "passed": true,
+      "detail": "rows=2160"
+    },
+    {
+      "name": "benchmark.unique_cells",
+      "passed": true,
+      "detail": "unique=2160/2160"
+    },
+    {
+      "name": "benchmark.complete_per_endpoint",
+      "passed": true,
+      "detail": "{'avicel': 360, 'chitin': 360, 'ldpe': 360, 'pet': 360, 'ps': 360, 'starch': 360}"
+    },
+    {
+      "name": "benchmark.finite_metrics",
+      "passed": true,
+      "detail": "finite=True"
+    },
+    {
+      "name": "benchmark.exploratory_screen",
+      "passed": true,
+      "detail": "Holm flags reproducible; hits=153"
+    },
+    {
+      "name": "exploratory.rate",
+      "passed": true,
+      "detail": "rows=24"
+    },
+    {
+      "name": "exploratory.auc_oof",
+      "passed": true,
+      "detail": "rows=468"
+    },
+    {
+      "name": "docking.saved_pet_benchmark",
+      "passed": true,
+      "detail": "CBMs=703, AUC=0.510130"
+    },
+    {
+      "name": "grouped.complete",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grouped.Holm2160",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "grouped.bootstrap_budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "avicel.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chitin.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ldpe.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pet.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ps.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.axes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.decisions",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.cache_provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.cache_orientation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.probability_maps",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.fold_roles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.mean20",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "starch.grouped.negative_calibration_audit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "failure_modes.constant_predictors_exposed",
+      "passed": true,
+      "detail": "all-positive/all-negative: AUC=0.5, AP=prevalence, MCC=0"
+    },
+    {
+      "name": "failure_modes.invalid_probability_guard",
+      "passed": true,
+      "detail": "values outside [0,1] are detectable"
+    },
+    {
+      "name": "models.registry_endpoints",
+      "passed": true,
+      "detail": "polymers=['avicel', 'chitin', 'ldpe', 'pet', 'ps', 'starch']"
+    },
+    {
+      "name": "models.registry_current_schema",
+      "passed": true,
+      "detail": "version=4, external=False"
+    },
+    {
+      "name": "models.registry_hashes",
+      "passed": true,
+      "detail": "data/metadata.csv=True, results/benchmark/benchmark_cells.csv=True, results/grouped_evaluation/all_models.csv=True, results/grouped_evaluation/summary.csv=True"
+    },
+    {
+      "name": "models.feature_parity",
+      "passed": true,
+      "detail": "sets=15, examples=720"
+    },
+    {
+      "name": "models.avicel.bundle",
+      "passed": true,
+      "detail": "estimators=1, probability=0.2159-0.8620"
+    },
+    {
+      "name": "models.chitin.bundle",
+      "passed": true,
+      "detail": "estimators=1, probability=0.4178-0.7225"
+    },
+    {
+      "name": "models.ldpe.bundle",
+      "passed": true,
+      "detail": "estimators=1, probability=0.2255-0.5244"
+    },
+    {
+      "name": "models.pet.bundle",
+      "passed": true,
+      "detail": "estimators=1, probability=0.2090-0.4171"
+    },
+    {
+      "name": "models.ps.bundle",
+      "passed": true,
+      "detail": "estimators=1, probability=0.1867-0.8027"
+    },
+    {
+      "name": "models.starch.bundle",
+      "passed": true,
+      "detail": "estimators=1, probability=0.2250-0.5409"
+    },
+    {
+      "name": "reproducibility.selected_models",
+      "passed": true,
+      "detail": "rows=6, polymers=['avicel', 'chitin', 'ldpe', 'pet', 'ps', 'starch']"
+    },
+    {
+      "name": "notebooks.count",
+      "passed": true,
+      "detail": "count=5"
+    },
+    {
+      "name": "notebooks.01_data_and_folds",
+      "passed": true,
+      "detail": "schema=valid, errors=0, unexecuted=0/4, stale_figure_names=0, dna_example=False"
+    },
+    {
+      "name": "notebooks.02_features",
+      "passed": true,
+      "detail": "schema=valid, errors=0, unexecuted=0/3, stale_figure_names=0, dna_example=False"
+    },
+    {
+      "name": "notebooks.03_sequence_signals",
+      "passed": true,
+      "detail": "schema=valid, errors=0, unexecuted=0/1, stale_figure_names=0, dna_example=False"
+    },
+    {
+      "name": "notebooks.04_benchmark",
+      "passed": true,
+      "detail": "schema=valid, errors=0, unexecuted=0/4, stale_figure_names=0, dna_example=False"
+    },
+    {
+      "name": "notebooks.05_select_and_calibrate",
+      "passed": true,
+      "detail": "schema=valid, errors=0, unexecuted=0/5, stale_figure_names=0, dna_example=False"
+    },
+    {
+      "name": "figures.article_set",
+      "passed": true,
+      "detail": "article prefixes: figure1_, figure2_, figure3_, figure5_, figure6_, figureS1_, figureS2_, figureS3_"
+    },
+    {
+      "name": "manuscript.skipped",
+      "passed": true,
+      "detail": "no manuscript in publication/ (not distributed); Word checks skipped"
+    },
+    {
+      "name": "release.no_internal_artifacts",
+      "passed": true,
+      "detail": "clean"
+    }
+  ]
+}

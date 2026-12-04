@@ -1,0 +1,23 @@
+{
+  "protocol": "five-fold grouped evaluation with inner calibration and threshold determination",
+  "algorithm_version": 1,
+  "inner_cache_version": 3,
+  "model_seeds": [
+    175289,
+    898294,
+    724857,
+    896698,
+    472014
+  ],
+  "cells": 360,
+  "outer_folds": 5,
+  "fits_per_outer_fold": 4,
+  "recipe_selection": false,
+  "calibration": "individual validation fold",
+  "bar_statistic": "arithmetic mean of 20 individual outer-fold AUCs; not AUC of averaged predictions",
+  "sources": {
+    "results/nested/checkpoints/ldpe/pairwise_scores.npy": "1532cb5468fd704e84cfd0e377778060508fe02a25aa8d5b8281dd808e5aa5fd",
+    "results/nested/checkpoints/ldpe/state.json": "999fee6908832fb415048ef584bca7cba3fb5c651601e18011e4282e0266a356",
+    "data/outer_folds.csv": "6b5ea9c89fe248cb4fd9019e326061ff3cde698e69ddab8cb0e8fe56048f6edd"
+  }
+}

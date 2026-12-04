@@ -1,0 +1,23 @@
+{
+  "protocol": "five-fold grouped evaluation with inner calibration and threshold determination",
+  "algorithm_version": 1,
+  "inner_cache_version": 3,
+  "model_seeds": [
+    175289,
+    898294,
+    724857,
+    896698,
+    472014
+  ],
+  "cells": 360,
+  "outer_folds": 5,
+  "fits_per_outer_fold": 4,
+  "recipe_selection": false,
+  "calibration": "individual validation fold",
+  "bar_statistic": "arithmetic mean of 20 individual outer-fold AUCs; not AUC of averaged predictions",
+  "sources": {
+    "results/nested/checkpoints/chitin/pairwise_scores.npy": "215aa6c46e94265f956fccdf47b7925e6414ee544aaf6a1fe90286f36b5b417c",
+    "results/nested/checkpoints/chitin/state.json": "63e9ef955af4b4cbbf9768ad7e23a8b383b8c5fbf8d606703ed8b39de0ce5417",
+    "data/outer_folds.csv": "6b5ea9c89fe248cb4fd9019e326061ff3cde698e69ddab8cb0e8fe56048f6edd"
+  }
+}

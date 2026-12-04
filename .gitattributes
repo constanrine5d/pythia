@@ -1,0 +1,7 @@
+# Keep published bytes identical across checkouts.
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.ipynb -text
+*.pdb -text -whitespace
+*.pdbqt -text -whitespace
+*.mol -text -whitespace

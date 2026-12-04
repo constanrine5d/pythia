@@ -1,0 +1,22 @@
+{
+  "n_scored": 703,
+  "n_binders": 208,
+  "n_nonbinders": 495,
+  "n_failures": 0,
+  "auc": 0.5101301476301476,
+  "n_original": 680,
+  "n_added": 23,
+  "primary_score": "Negative of the lowest Vina score among the three focused searches",
+  "panel_sha256": "ec209cd9a1a30a2efe3dfca3e704de32b8dd3e9708d4268bfb96209bb28c2494",
+  "scores_sha256": "7086ab2713a777ac02df255796390b421fe7601be4fe00a2ed59bb9ff5bfe7b4",
+  "source_runs": {
+    "original": {
+      "input_manifest_sha256": "50219bf378c63723e8bd4d267b48f5af65f531b074a81fb25c966a3be83f79c0",
+      "vina_sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644"
+    },
+    "additions": {
+      "input_manifest_sha256": "d1b2d60eb8fe1fe57cf70a4ebe493db4ed98f7fac7fb73783539d43f2c81f6b2",
+      "vina_sha256": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644"
+    }
+  }
+}

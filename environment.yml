@@ -1,0 +1,33 @@
+# Pythia — sequence-only pipeline.
+#
+# Versions are pinned to the ones the released models were fitted and pickled with.
+# scikit-learn in particular: unpickling models/*.joblib under a different minor version
+# raises InconsistentVersionWarning and predictions are not guaranteed identical.
+#
+# The active models use sequence features and scikit-learn estimators.
+name: igem_ai
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12.2
+  - numpy=1.26.4
+  - pandas=2.2.3
+  - scipy=1.15.3
+  - scikit-learn=1.6.1
+  # explicit: models/*.joblib are written and read directly, not only via sklearn
+  - joblib=1.4.2
+  - matplotlib=3.10.3
+  - pillow=11.3.0
+  - librsvg
+  - xgboost=3.3.0
+  - lightgbm=4.7.0
+  - catboost=1.2.10
+  - jupyterlab=4
+  - ipykernel
+  - nbformat=5.10.4
+  - nbclient=0.10.2
+  - nbconvert
+  - tqdm=4.67.1
+  - biopython=1.85
+  - mmseqs2=18.8cc5c   # required for the published sequence clusters
