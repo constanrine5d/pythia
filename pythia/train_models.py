@@ -1,6 +1,6 @@
 """Released models under a conventional train / validation / test regime.
 
-The grouped comparison evaluates every fixed setup. This module fits
+Homology-clustered cross-validation evaluates every setup. This module fits
 separate artifacts for the fixed setup under a train/validate/test split: one seed fixes the grouped
 five-fold fold assignment and every source of estimator randomness, and each polymer gets
 exactly one model per seed.

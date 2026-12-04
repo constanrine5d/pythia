@@ -3,7 +3,7 @@
 For each setup, an outer/validation pair excludes two grouped folds from fitting.
 The remaining three folds train the estimator. The saved matrix records predictions
 for each excluded fold in the opposite outer/validation orientation. The fixed-setup
-five-fold evaluation is implemented in pythia.grouped_evaluation.
+five-fold homology-clustered cross-validation is implemented in pythia.grouped_evaluation.
 
 One fit per distinct three-fold training set and seed supplies scores for both
 excluded folds. Multinomial naive Bayes uses training-fitted min–max scaling
@@ -410,7 +410,7 @@ def _holm(values: np.ndarray) -> np.ndarray:
 
 
 def main(argv=None):
-    """Run the grouped evaluation from the command line."""
+    """Run homology-clustered cross-validation from the command line."""
     from pythia.grouped_evaluation import main as evaluate
     evaluate(argv)
 

@@ -1,5 +1,5 @@
 {
-  "protocol": "five-fold grouped evaluation with inner calibration and threshold determination",
+  "protocol": "five-fold homology-clustered cross-validation with inner calibration and threshold determination",
   "algorithm_version": 1,
   "inner_cache_version": 3,
   "model_seeds": [

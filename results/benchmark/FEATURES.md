@@ -1,16 +1,16 @@
 # Sequence feature sets
 
-All features use isolated CBM-domain sequences. No structure, surface,
+All features use isolated CBM sequences. No structure, surface,
 alignment or database-derived features are used.
 
-The benchmark evaluates all fifteen non-empty combinations of four blocks.
+The benchmark evaluates all fifteen non-empty combinations of four feature sets.
 
-## Feature blocks
+## Feature sets
 
-| block | features | definition |
+| Feature set | features | definition |
 |---|---:|---|
-| `aac` | 21 | 20 standard amino-acid fractions and natural-log domain length |
-| `phys` | 15 | 13 ProteinAnalysis descriptors and two aromatic-gap summaries |
+| `aac` | 21 | 20 standard amino-acid fractions and the natural logarithm of CBM length |
+| `phys` | 15 | 13 ProteinAnalysis features and two aromatic-gap summaries |
 | `class` | 6 | Fractions over six residue classes |
 | `pair` | 36 | Frequencies of 36 ordered adjacent residue-class pairs |
 
@@ -34,9 +34,9 @@ The benchmark evaluates all fifteen non-empty combinations of four blocks.
 | `phys+class+pair` | 57 |
 | `aac+phys+class+pair` | 78 |
 
-## Phys descriptors
+## Physicochemical features
 
-The first thirteen descriptors use Biopython ProteinAnalysis:
+The first thirteen features use Biopython ProteinAnalysis:
 
 - `molecular_weight`
 - `aromaticity`
@@ -58,8 +58,8 @@ Two additional summaries use gaps between successive F, W and Y residues:
 - `aromatic_gap_sd`
 
 Gap summaries are zero when fewer than two aromatic residues are present.
-Descriptor relationships with composition and length can produce redundancy;
-including a descriptor does not establish independent biological information.
+Feature relationships with composition and length can produce redundancy;
+including a feature does not establish independent biological information.
 
 ## Reduced alphabet
 
@@ -73,13 +73,13 @@ including a descriptor does not establish independent biological information.
 | glycine / proline | `S` | G P |
 
 Class fractions can be reconstructed by summing amino-acid fractions.
-Pair frequencies divide ordered adjacent-pair counts by domain length minus one.
+Pair frequencies divide ordered adjacent-pair counts by CBM length minus one.
 Using six classes gives 36 pair features instead of 400 amino-acid pairs.
 Pair features encode local order; aromatic-gap summaries also capture spacing.
 
 ## Interpretation
 
 Matched benchmark comparisons estimate descriptive performance differences
-when a block is added to the same model and endpoint. The seven non-empty
+when a feature set is added for the same classifier architecture and polymer. The seven non-empty
 contexts for each addition are averaged in the marginal comparison.
 These comparisons do not establish feature-set equivalence or causal effects.

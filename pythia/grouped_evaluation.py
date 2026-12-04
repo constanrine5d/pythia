@@ -1,4 +1,4 @@
-"""Five-fold grouped evaluation with inner calibration and threshold determination.
+"""Five-fold homology-clustered cross-validation with inner calibration and threshold determination.
 
 Every one of the 360 fixed classifier/feature setups is evaluated on every outer
 fold. There is no architecture or feature selection inside a fold. The
@@ -7,7 +7,7 @@ There is no additional four-fold fit or best-setup choice.
 
 Each setup has 20 outer evaluations (five outer folds by four inner fits). The
 reported mean is the mean of those metrics, not a metric of averaged predictions.
-This grouped comparison is distinct from the evaluation of the six forests selected for release.
+The six random forests selected for release were evaluated separately.
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ from pythia.seqsearch import FEATURE_SET_KEYS, FEATURE_SET_SIZES, POLYMERS, poly
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "figure-build" / "grouped_evaluation"
-PROTOCOL = "five-fold grouped evaluation with inner calibration and threshold determination"
+PROTOCOL = "five-fold homology-clustered cross-validation with inner calibration and threshold determination"
 ALGORITHM_VERSION = 1
 DEFAULT_BOOTSTRAPS = 4_000
 

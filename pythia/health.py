@@ -50,7 +50,7 @@ NOTEBOOKS = ROOT / "notebooks"
 # The release uses 720 isolated CBM domains and sequence-derived model inputs.
 DATASET_SIZE = 720
 LENGTH_RANGE = (28, 172)
-N_NOTEBOOKS = 5
+N_NOTEBOOKS = 4
 N_EXCLUDED = 9
 EXCLUSION_REASONS = {"not_a_cbm", "tandem_construct"}
 FIGURES = ROOT / "figure-build"

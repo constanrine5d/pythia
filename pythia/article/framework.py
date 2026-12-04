@@ -129,7 +129,7 @@ def make_arrow(idx: int):
 
 
 # =========================================================================
-# PANEL a: CBM binding dataset and homology-aware training split
+# PANEL a: CBM binding dataset and homology-clustered fold assignment
 # =========================================================================
 def build_panel_a():
     """Panel a: Curated depletion assays + 5 cluster-disjoint folds stacked vertically."""
@@ -137,7 +137,7 @@ def build_panel_a():
     cw = COL_W[0]
     out = ['<g id="panel-a-dataset-homology">']
 
-    # Dataset and grouped-fold panel heading.
+    # Dataset and fold-assignment panel heading.
     out.append(text(x, 22, "a", 15.0, BLACK, "start", "bold"))
 
     top_y = 50.0
@@ -307,7 +307,7 @@ def build_panel_a():
 # PANEL b: Model and feature comparison
 # =========================================================================
 def build_panel_b():
-    """Panel b: grouped evaluation and the fixed setup panel."""
+    """Panel b: homology-clustered cross-validation and release model specification."""
     x = COLX[1]
     cw = COL_W[1]
     out = ['<g id="panel-b-grouped-evaluation">']

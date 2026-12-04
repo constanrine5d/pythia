@@ -110,7 +110,7 @@ def load_benchmark_cells():
     f = GROUPED / 'all_models.csv'
     if not f.exists():
         raise FileNotFoundError(
-            'all_models.csv not found — finish the grouped evaluation first.')
+            'all_models.csv not found. Run the homology-clustered cross-validation notebook first.')
     b = pd.read_csv(f)
     b = b[~b.model.isin(TRIVIAL)].reset_index(drop=True)
     keys = ['polymer', 'features', 'model']
@@ -334,13 +334,11 @@ CANONICAL_FEATURE_SETS = ('aac', 'phys', 'class', 'pair')   # how the benchmark 
 
 # ═════════════════════════════════════════════════════════════ 5 — feature sets
 def figure_feature_sets():
-    """The 2^4-1 factorial over the four sequence blocks.
+    """Compare all 15 combinations and the marginal contribution of each feature set.
 
-    Panel a is an UpSet-style matrix rather than fifteen tick labels, which at this
-    count are unreadable; the dot matrix lets a block's column be scanned to see what
-    its presence is worth. Panel b is the statistic the factorial exists to compute --
-    each block's marginal value, paired within (polymer, model) across all seven
-    contexts of the other three blocks.
+    Panel a uses a dot matrix to show which feature sets each combination contains.
+    Panel b averages matched AUC differences within each polymer and classifier
+    architecture across the seven nonempty combinations of the other feature sets.
     """
     from itertools import combinations
     b = load_benchmark()
@@ -450,7 +448,7 @@ def figure_feature_sets():
     ax.set_xticks(np.arange(len(shown)))
     ax.set_xticklabels([BLAB[x] for x in shown], fontsize=6.8, linespacing=1.35)
     ax.set_xlim(-0.65, len(shown) - 0.35)
-    ax.set_ylabel('Mean ΔAUC from adding the block', fontsize=FS_LABEL)
+    ax.set_ylabel('Mean ΔAUC from adding the feature set', fontsize=FS_LABEL)
     ax.tick_params(labelsize=6.6, length=2)
     ax.margins(y=0.26)
     best = max(stats_, key=lambda k: stats_[k][0])
@@ -493,7 +491,7 @@ def figure_feature_sets():
         y=1.20)
 
     save(fig, 'figure5_feature_sets',
-         'Full factorial over the four sequence blocks, the marginal value of each, and '
+         'All combinations of the four sequence feature sets, their marginal contributions, and '
          'how that value differs between polymers.')
 
 
@@ -768,9 +766,9 @@ def figure_campaign():
     missing = sorted({r for r in shipped.values()} - set(runs.run_id))
     if missing:
         raise RuntimeError(
-            f'The campaign covers {runs.run_id.nunique()} seeds and is missing '
-            f'the shipped run(s) {", ".join(missing)}. Rebuild the full campaign table '
-            'in notebook 05 before drawing the release campaign panel.')
+            f'The evaluation covers {runs.run_id.nunique()} seeds and is missing '
+            f'the released model run(s) {", ".join(missing)}. Run Notebook 04 '
+            'to rebuild the complete table for the release models evaluation figure.')
     rng = np.random.default_rng(11)
 
     fig = plt.figure(figsize=(11.2, 7.8))

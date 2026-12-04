@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "n_checks": 119,
+  "n_checks": 118,
   "n_failed": 0,
   "checks": [
     {
@@ -556,7 +556,7 @@
     {
       "name": "notebooks.count",
       "passed": true,
-      "detail": "count=5"
+      "detail": "count=4"
     },
     {
       "name": "notebooks.01_data_and_folds",
@@ -564,22 +564,17 @@
       "detail": "schema=valid, errors=0, unexecuted=0/4, stale_figure_names=0, dna_example=False"
     },
     {
-      "name": "notebooks.02_features",
-      "passed": true,
-      "detail": "schema=valid, errors=0, unexecuted=0/3, stale_figure_names=0, dna_example=False"
-    },
-    {
-      "name": "notebooks.03_sequence_signals",
-      "passed": true,
-      "detail": "schema=valid, errors=0, unexecuted=0/1, stale_figure_names=0, dna_example=False"
-    },
-    {
-      "name": "notebooks.04_benchmark",
+      "name": "notebooks.02_features_and_binding",
       "passed": true,
       "detail": "schema=valid, errors=0, unexecuted=0/4, stale_figure_names=0, dna_example=False"
     },
     {
-      "name": "notebooks.05_select_and_calibrate",
+      "name": "notebooks.03_benchmark",
+      "passed": true,
+      "detail": "schema=valid, errors=0, unexecuted=0/4, stale_figure_names=0, dna_example=False"
+    },
+    {
+      "name": "notebooks.04_select_and_calibrate",
       "passed": true,
       "detail": "schema=valid, errors=0, unexecuted=0/5, stale_figure_names=0, dna_example=False"
     },

@@ -1,16 +1,16 @@
 {
-  "release": "best run per endpoint, 100-seed campaign",
-  "selection_rule": "For each endpoint independently, the run with the highest held-out test AUC among runs with an order-preserving Platt calibration (non-negative slope). Eligibility uses validation predictions; the final choice uses test AUC and its reported performance is optimistic. Where the top-AUC run inverted, the next eligible run ships and rank_of_100 records where it sat in the full campaign.",
+  "release": "highest eligible test AUC per polymer in the 100-seed evaluation",
+  "selection_rule": "For each polymer independently, the run with the highest test AUC among runs with an order-preserving Platt calibration (non-negative slope). Eligibility uses validation predictions; the final choice uses test AUC and its reported performance is optimistic. Where the top-AUC run inverted, the next eligible run ships and rank_of_100 records where it sat in the full campaign.",
   "DISCLOSURE": [
-    "The released AUCs are maxima over eligible runs of 100 repartitions of one dataset and exceed campaign means by +0.071 to +0.145. This is selection uplift, not a measured bias on new data. All-recipe five-fold grouped evaluation with individual validation calibration is the internal configuration comparison; Notebook 05 describes the fixed-recipe campaign. Neither independently validates these selected artifacts.",
+    "The released AUCs are maxima over eligible runs of 100 fold assignments of one dataset and exceed campaign means by +0.071 to +0.145. This is selection uplift, not a measured bias on new data. The 360 setups per polymer were compared by five-fold homology-clustered cross-validation with separate validation calibration for each fit. Notebook 04 describes the release models evaluation. Neither independently validates these selected artifacts.",
     "Per-run confidence intervals and Holm p-values do not account for release-run selection and must not be interpreted as selection-adjusted inference.",
     "A negative Platt slope reverses score order, not necessarily every binary call. The guard rejects this fit and applies a prevalence-based raw-score cutoff. It affected 49 of 600 campaign models. In a post-hoc audit, test MCC improved in 43 and worsened in 6. Raw-score AUC is unchanged. No currently released model has a discarded calibrator. Order-preserving calibration does not guarantee accurate probabilities.",
     "Calibration eligibility is calculated from validation predictions, but the guard was introduced after auditing the campaign. Final release selection uses test AUC; these test data are therefore not independent evaluation data for the release.",
     "Chitin ships rank 2 (AUC 0.6842) because higher-ranked runs had negative calibration slopes; PET ships rank 3 (AUC 0.6383) because higher-ranked runs had negative calibration slopes.",
-    "The model has higher test AUC than the best training-selected single descriptor from all 78 features in 80/100 partitions (Avicel), 39/100 partitions (Chitin), 68/100 partitions (LDPE), 65/100 partitions (PET), 78/100 partitions (PS), 54/100 partitions (Starch). These are descriptive within-dataset comparisons, not independent confirmations of population-level superiority."
+    "The model has higher test AUC than the best training-selected single feature from all 78 features in 80/100 runs (Avicel), 39/100 partitions (Chitin), 68/100 partitions (LDPE), 65/100 partitions (PET), 78/100 partitions (PS), 54/100 partitions (Starch). These are descriptive within-dataset comparisons, not independent confirmations of population-level superiority."
   ],
-  "design": "Per endpoint: 3 folds train, 1 fold fits the Platt calibrator and MCC threshold, 1 fold tests. A calibrator whose slope is negative is discarded and replaced by a prevalence-quantile cutoff on the raw score in campaign artifacts. Such runs are excluded from the current release. Folds group proteins by MMseqs2 cluster at 50% identity, 0.80 coverage.",
-  "campaign": "notebooks/05_select_and_calibrate.ipynb, 100 seeds, 600 models",
+  "design": "Per polymer: 3 folds train, 1 fold fits the Platt calibrator and MCC threshold, 1 fold tests. A calibrator whose slope is negative is discarded and replaced by a prevalence-quantile cutoff on the raw score in campaign artifacts. Such runs are excluded from the current release. Folds group proteins by MMseqs2 cluster at 50% identity, 0.80 coverage.",
+  "campaign": "notebooks/04_select_and_calibrate.ipynb, 100 seeds, 600 models",
   "models": {
     "avicel": {
       "file": "avicel.joblib",
@@ -276,7 +276,7 @@
   "hashes": {
     "data/metadata.csv": "23456623921bbe5141ab5dcd6aa750073504c60aa41b290251dcb1a3ab43ae32",
     "results/benchmark/benchmark_cells.csv": "2d051b734312668ed5d05814fbd249435441934a1cffe54f83668d14bf632ca1",
-    "results/grouped_evaluation/all_models.csv": "5a29485aff5b0b53a3259e23a1db91bd6329dbb44fd02ba53a24bb0b9b46493c",
+    "results/grouped_evaluation/all_models.csv": "af27f1cec3ba1d6b3caff5ab4e93f7c53693f37303b6ace6d4b1b840b2f1936e",
     "results/grouped_evaluation/summary.csv": "baa4b274138c37b57531d5ed4995dbf46f71530f9b7dc777396d1d6ddc566394"
   },
   "hashes_note": "sha256 of file contents with wall-clock timing columns removed, so an honest re-run does not trip the drift guard. See pythia.health.content_sha256."

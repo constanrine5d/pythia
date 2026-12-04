@@ -7,7 +7,7 @@ to run an analysis with different fold assignment and estimator seeds:
     PYTHIA_MODEL_SEEDS=11,22,33,44,55
 
 ``SPLIT_SEED`` controls the grouped fold assignment. ``MODEL_SEEDS`` are the
-estimator seeds used for stochastic classifiers in the grouped evaluation.
+estimator seeds used for stochastic classifiers in homology-clustered cross-validation.
 """
 
 from __future__ import annotations
